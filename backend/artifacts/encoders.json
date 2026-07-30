@@ -1,0 +1,23 @@
+{
+  "Sex": {
+    "Female": 0,
+    "Male": 1
+  },
+  "residence": {
+    "Rural": 0,
+    "Urban": 1
+  },
+  "wealth": {
+    "1 Poorest": 0,
+    "2 Second": 1,
+    "3 Middle": 2,
+    "4 Fourth": 3,
+    "5 Richest": 4
+  },
+  "education_level": {
+    "1 No formal Schooling": 0,
+    "2 Primary school incomplete": 1,
+    "3 Primary school  complete": 2,
+    "4 Secondary school and above": 3
+  }
+}

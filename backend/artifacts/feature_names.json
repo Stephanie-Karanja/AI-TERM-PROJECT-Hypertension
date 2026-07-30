@@ -1,0 +1,19 @@
+[
+  "Age_in_single_years",
+  "Sex",
+  "residence",
+  "wealth",
+  "education_level",
+  "Currently_smoking",
+  "ever_consumed_alcohol",
+  "days_per_week_consuming_fruit",
+  "days_per_week_consuming_vegetables",
+  "days_per_week_soda_is_consumed",
+  "days_per_week_walking_or_cycling",
+  "hours_spent_on_sitting_or_reclining_per_day",
+  "height",
+  "weight",
+  "waist_circumference",
+  "BMI",
+  "High_sedentary_time"
+]
